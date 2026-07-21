@@ -1,0 +1,11 @@
+port: 7880
+
+keys:
+  devkey: 7a8bfde9c1234e567890f12345abcde67f8901234ab5678cde9
+
+rtc:
+  tcp_port: 7881
+  udp_port: 7882
+
+logging:
+  level: info

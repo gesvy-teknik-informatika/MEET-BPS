@@ -1,0 +1,31 @@
+name: Deploy
+
+on:
+  push:
+    branches: [master]
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Deploy via SSH
+        uses: appleboy/ssh-action@v1.0.3
+        with:
+          host: ${{ secrets.SSH_HOST }}
+          username: ${{ secrets.SSH_USER }}
+          key: ${{ secrets.SSH_KEY }}
+          port: ${{ secrets.SSH_PORT }}
+          script: |
+            cd ${{ secrets.PROJECT_PATH }}
+            git pull origin master
+            composer install --no-dev --optimize-autoloader --ignore-platform-reqs
+            npm run build
+            php8.4 artisan migrate --force
+            php8.4 artisan optimize:clear
+            php8.4 artisan optimize
+            sudo supervisorctl restart bps-queue:*
+            sudo supervisorctl restart bps-reverb
+            sudo systemctl reload php8.4-fpm
+            sudo systemctl reload nginx
