@@ -260,7 +260,7 @@
              x-transition:leave="transition ease-in duration-200"
              x-transition:leave-start="opacity-100 scale-100"
              x-transition:leave-end="opacity-0 scale-95"
-             class="card w-full max-w-xl flex flex-col max-h-[90vh] overflow-hidden">
+             class="card w-full max-w-2xl flex flex-col max-h-[90vh] overflow-hidden">
             <div class="px-6 py-5 border-b flex items-center justify-between shrink-0" style="border-color:var(--divider)">
                 <div>
                     <h3 class="text-lg font-semibold" style="color:var(--text-primary)">Buat Agenda Baru</h3>
@@ -416,8 +416,8 @@
              x-transition:leave="transition ease-in duration-200"
              x-transition:leave-start="opacity-100 scale-100"
              x-transition:leave-end="opacity-0 scale-95"
-             class="card w-full max-w-md overflow-hidden">
-            <div class="px-6 py-5 border-b flex items-center justify-between" style="border-color:var(--divider)">
+             class="card w-full max-w-2xl flex flex-col max-h-[90vh] overflow-hidden">
+            <div class="px-6 py-5 border-b flex items-center justify-between shrink-0" style="border-color:var(--divider)">
                 <div>
                     <h3 class="text-lg font-semibold" style="color:var(--text-primary)">Edit Agenda</h3>
                     <p class="text-xs mt-0.5" style="color:var(--text-muted)">Perbarui detail agenda</p>
@@ -426,7 +426,7 @@
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
                 </button>
             </div>
-            <form method="POST" x-bind:action="updateUrl(editId)" class="p-6 space-y-5">
+            <form method="POST" x-bind:action="updateUrl(editId)" class="p-6 space-y-5 overflow-y-auto min-h-0">
                 @csrf @method('PUT')
                 <input type="hidden" name="_edit_id" :value="editId">
                 <div>
