@@ -21,7 +21,7 @@
         <div class="flex items-center gap-2.5 mb-3">
             <svg class="w-5 h-5 text-violet-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h7"/></svg>
             <h3 class="text-sm font-bold" style="color:#a78bfa">Ringkasan Eksekutif</h3>
-            <span class="ml-auto text-xs px-2 py-0.5 rounded-full font-medium" style="background:rgba(139,92,246,0.12);color:#a78bfa">Gemini AI</span>
+            <span class="ml-auto text-xs px-2 py-0.5 rounded-full font-medium" style="background:rgba(139,92,246,0.12);color:#a78bfa">DeepSeek AI</span>
         </div>
         <p class="text-sm leading-relaxed whitespace-pre-line" style="color:var(--text-secondary, #d1d5db)">{{ $ringkasan }}</p>
     </div>

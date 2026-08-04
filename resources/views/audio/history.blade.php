@@ -98,7 +98,7 @@
                             </div>
                             @elseif(!empty($notulensi) && isset($notulensi['error']) && !$notulensiModel)
                             <div class="mt-3 rounded-lg p-3 border" style="background:rgba(239,68,68,0.05);border-color:rgba(239,68,68,0.15)">
-                                <p class="text-xs font-semibold text-red-600 mb-1">Gemini AI Error</p>
+                                <p class="text-xs font-semibold text-red-600 mb-1">DeepSeek AI Error</p>
                                 <p class="text-xs" style="color:var(--text-secondary)">{{ $notulensi['error'] }}</p>
                             </div>
                             @elseif(!$hasNotulensi)

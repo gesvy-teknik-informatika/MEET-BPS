@@ -207,7 +207,7 @@
                     &nbsp;&bull;&nbsp; Ukuran: {{ number_format($liveAudio->file_size_bytes / 1024 / 1024, 2) }} MB
                 </p>
             </div>
-            <span class="header-badge">Gemini AI &bull; v1</span>
+            <span class="header-badge">DeepSeek AI &bull; v1</span>
         </div>
     </div>
 
@@ -227,7 +227,7 @@
                 <td class="label">Status</td>
                 <td>
                     @if($notulensi && !isset($notulensi['error']))
-                        <span class="badge-done">✓ Gemini Selesai</span>
+                        <span class="badge-done">✓ DeepSeek Selesai</span>
                     @else
                         <span style="color:#dc2626;font-weight:bold;">✗ Gagal</span>
                     @endif
@@ -353,7 +353,7 @@
 
         @else
             <p style="color:#6b7280;font-style:italic;text-align:center;padding:20px;">
-                Notulensi belum tersedia — Gemini AI masih memproses rekaman.
+                Notulensi belum tersedia — DeepSeek AI masih memproses rekaman.
             </p>
         @endif
 

@@ -26,7 +26,7 @@
                 <h2 class="text-xl font-bold" style="color:var(--text-primary)">{{ $notulensi->meeting?->nama_rapat ?? '-' }}</h2>
                 <p class="text-sm" style="color:var(--text-muted)">
                     {{ $notulensi->tanggal_generate ? \Carbon\Carbon::parse($notulensi->tanggal_generate)->translatedFormat('d M Y') : '-' }}
-                    &middot; {{ $notulensi->openai_model ?? 'Gemini' }}
+                    &middot; {{ $notulensi->openai_model ?? 'DeepSeek' }}
                 </p>
             </div>
             <div class="flex items-center gap-2">

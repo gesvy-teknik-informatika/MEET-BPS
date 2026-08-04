@@ -37,7 +37,7 @@
                         </div>
                     </td>
                     <td>{{ $n->tanggal_generate ? \Carbon\Carbon::parse($n->tanggal_generate)->translatedFormat('d M Y') : $n->created_at->translatedFormat('d M Y') }}</td>
-                    <td><span class="badge" style="background:rgba(16,185,129,0.1);color:#10b981">{{ $n->openai_model ?? 'Gemini' }}</span></td>
+                    <td><span class="badge" style="background:rgba(16,185,129,0.1);color:#10b981">{{ $n->openai_model ?? 'DeepSeek' }}</span></td>
                     <td class="max-w-xs" style="color:var(--text-secondary)"><span class="line-clamp-2">{{ $n->ringkasan }}</span></td>
                     <td>
                         <div class="flex items-center justify-end gap-2">

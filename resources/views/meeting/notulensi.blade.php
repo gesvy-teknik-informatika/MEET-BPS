@@ -186,7 +186,7 @@
 
             <!-- Footer Details -->
             <div class="pt-6 border-t border-gray-800 flex flex-col sm:flex-row justify-between items-center text-xs text-gray-500 gap-2">
-                <span>Model AI: <strong class="text-gray-400">{{ $notulensi->openai_model ?? 'Gemini' }}</strong></span>
+                <span>Model AI: <strong class="text-gray-400">{{ $notulensi->openai_model ?? 'DeepSeek' }}</strong></span>
                 <span>ID Notulensi: <span class="font-mono">#NT-{{ $notulensi->id }}</span></span>
                 <span>Dibuat otomatis pada {{ $notulensi->created_at?->format('d/m/Y H:i') }}</span>
             </div>

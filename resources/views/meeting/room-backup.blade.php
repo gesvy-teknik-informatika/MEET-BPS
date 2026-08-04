@@ -1419,7 +1419,7 @@
                 <div class="flex items-center gap-3"><span class="flex h-3 w-3 relative"><span
                             class="animate-ping absolute inline-flex h-full w-full rounded-full bg-violet-400 opacity-75"></span><span
                             class="relative inline-flex rounded-full h-3 w-3 bg-violet-500"></span></span>
-                    <h2 class="text-lg font-bold text-white">Notulensi Rapat AI (Gemini)</h2>
+                    <h2 class="text-lg font-bold text-white">Notulensi Rapat AI (DeepSeek)</h2>
                 </div>
                 <button id="closeNotulensiModalBtn"
                     class="text-gray-400 hover:text-white transition text-sm font-semibold bg-gray-800 hover:bg-gray-700 px-3.5 py-1.5 rounded-lg">Tutup</button>
@@ -1435,7 +1435,7 @@
                             </svg>
                             <h3 class="text-sm font-bold text-violet-400">Ringkasan Eksekutif</h3>
                             <span class="ml-auto text-xs px-2 py-0.5 rounded-full font-medium"
-                                style="background:rgba(139,92,246,0.12);color:#a78bfa">Gemini AI</span>
+                                style="background:rgba(139,92,246,0.12);color:#a78bfa">DeepSeek AI</span>
                         </div>
                         <p id="modalRingkasan" class="text-sm leading-relaxed whitespace-pre-line text-gray-300">
                             Memproses...</p>

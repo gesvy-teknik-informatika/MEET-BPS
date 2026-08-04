@@ -63,7 +63,7 @@
                 @if($notulensi && !isset($notulensi['error']))
                     <span class="inline-flex items-center gap-1 text-sm font-semibold text-green-700">
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                        Gemini Selesai
+                        DeepSeek Selesai
                     </span>
                 @elseif($notulensi && isset($notulensi['error']))
                     <span class="inline-flex items-center gap-1 text-sm font-semibold text-red-500">
@@ -117,8 +117,8 @@
             <div class="w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4" style="background:rgba(234,179,8,0.1)">
                 <svg class="w-8 h-8 animate-spin" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" style="color:var(--text-muted)"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
             </div>
-            <h3 class="text-lg font-semibold mb-2" style="color:var(--text-primary)">Gemini AI Masih Memproses</h3>
-            <p class="text-sm max-w-sm mx-auto" style="color:var(--text-secondary)">Notulensi akan muncul otomatis setelah Gemini selesai menganalisis transkrip audio. Silakan cek kembali beberapa saat lagi.</p>
+            <h3 class="text-lg font-semibold mb-2" style="color:var(--text-primary)">DeepSeek AI Masih Memproses</h3>
+            <p class="text-sm max-w-sm mx-auto" style="color:var(--text-secondary)">Notulensi akan muncul otomatis setelah DeepSeek selesai menganalisis transkrip audio. Silakan cek kembali beberapa saat lagi.</p>
             <a href="{{ route('audio.show', $liveAudio->id) }}" class="inline-flex items-center gap-2 mt-5 text-sm font-medium transition" style="color:var(--text-secondary)">
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
                 Refresh Halaman
