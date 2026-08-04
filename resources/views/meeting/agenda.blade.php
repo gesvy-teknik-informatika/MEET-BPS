@@ -131,9 +131,9 @@
              x-transition:leave="transition ease-in duration-200"
              x-transition:leave-start="opacity-100 scale-100"
              x-transition:leave-end="opacity-0 scale-95"
-             class="page-card w-full max-w-md overflow-hidden">
+             class="page-card w-full max-w-xl flex flex-col max-h-[90vh] overflow-hidden">
 
-            <div class="px-6 py-5 border-b flex items-center justify-between" style="border-color:var(--divider)">
+            <div class="px-6 py-5 border-b flex items-center justify-between shrink-0" style="border-color:var(--divider)">
                 <div>
                     <h3 class="text-lg font-semibold" style="color:var(--text-primary)">Buat Agenda Baru</h3>
                     <p class="text-xs mt-0.5" style="color:var(--text-muted)">Isi detail agenda yang akan dibuat</p>
@@ -146,7 +146,7 @@
                 </button>
             </div>
 
-            <form method="POST" action="{{ route('meeting.create') }}" class="p-6 space-y-5">
+            <form method="POST" action="{{ route('meeting.create') }}" class="p-6 space-y-5 overflow-y-auto min-h-0">
                 @csrf
                 <input type="hidden" name="waktu_rapat" value="scheduled">
 
