@@ -260,8 +260,8 @@
              x-transition:leave="transition ease-in duration-200"
              x-transition:leave-start="opacity-100 scale-100"
              x-transition:leave-end="opacity-0 scale-95"
-             class="card w-full max-w-2xl flex flex-col max-h-[90vh] overflow-hidden">
-            <div class="px-6 py-5 border-b flex items-center justify-between shrink-0" style="border-color:var(--divider)">
+             class="card w-full max-w-2xl flex flex-col max-h-[90dvh] overflow-hidden">
+            <div class="px-4 sm:px-6 py-4 sm:py-5 border-b flex items-center justify-between shrink-0" style="border-color:var(--divider)">
                 <div>
                     <h3 class="text-lg font-semibold" style="color:var(--text-primary)">Buat Agenda Baru</h3>
                     <p class="text-xs mt-0.5" style="color:var(--text-muted)">Isi detail agenda yang akan dibuat</p>
@@ -270,103 +270,102 @@
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
                 </button>
             </div>
-            <form method="POST" action="{{ route('admin.meetings.store') }}" class="p-6 space-y-5 overflow-y-auto min-h-0">
+            <form method="POST" action="{{ route('admin.meetings.store') }}" class="p-4 sm:p-6 overflow-y-auto min-h-0">
                 @csrf
                 <input type="hidden" name="tipe_rapat" value="terjadwal">
                 <input type="hidden" name="_source" value="agenda">
-                <div>
-                    <label class="block text-sm font-semibold mb-1.5" style="color:var(--text-secondary)">Nama Agenda <span class="text-red-400">*</span></label>
-                    <input type="text" name="nama_rapat" required placeholder="Contoh: Rapat Koordinasi Bulanan"
-                           class="w-full px-4 py-2.5 input-theme rounded-xl outline-none transition text-sm">
-                    @error('nama_rapat') <p class="text-red-400 text-xs mt-1">{{ $message }}</p> @enderror
-                </div>
-                <div>
-                    <label class="block text-sm font-semibold mb-2" style="color:var(--text-secondary)">Jenis Agenda</label>
-                    <div class="grid grid-cols-2 gap-3">
-                        <label class="cursor-pointer">
-                            <input type="radio" name="jenis_rapat" value="Online" x-model="createJenis" class="peer sr-only">
-                            <div class="rounded-xl border-2 px-4 py-3 text-center hover:border-violet-300 peer-checked:border-violet-500 peer-checked:bg-violet-500/10 transition" style="border-color:var(--card-border);color:var(--text-secondary)">
-                                <div class="flex justify-center mb-1">
-                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-                                </div>
-                                <div class="font-semibold text-sm" style="color:var(--text-primary)">Online</div>
-                                <div class="text-xs mt-0.5" style="color:var(--text-muted)">Rapat dengan link</div>
-                            </div>
-                        </label>
-                        <label class="cursor-pointer">
-                            <input type="radio" name="jenis_rapat" value="Offline" x-model="createJenis" class="peer sr-only">
-                            <div class="rounded-xl border-2 px-4 py-3 text-center hover:border-violet-300 peer-checked:border-violet-500 peer-checked:bg-violet-500/10 transition" style="border-color:var(--card-border);color:var(--text-secondary)">
-                                <div class="flex justify-center mb-1">
-                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-                                </div>
-                                <div class="font-semibold text-sm" style="color:var(--text-primary)">Offline</div>
-                                <div class="text-xs mt-0.5" style="color:var(--text-muted)">Acara / Kegiatan</div>
-                            </div>
-                        </label>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+                    <div class="md:col-span-2">
+                        <label class="block text-sm font-semibold mb-1.5" style="color:var(--text-secondary)">Nama Agenda <span class="text-red-400">*</span></label>
+                        <input type="text" name="nama_rapat" required placeholder="Contoh: Rapat Koordinasi Bulanan"
+                               class="w-full px-4 py-2.5 input-theme rounded-xl outline-none transition text-sm">
+                        @error('nama_rapat') <p class="text-red-400 text-xs mt-1">{{ $message }}</p> @enderror
                     </div>
-                    @error('jenis_rapat') <p class="text-red-400 text-xs mt-1">{{ $message }}</p> @enderror
-                </div>
-                <!-- Hak Akses Rapat -->
-                <div>
-                    <label class="block text-sm font-semibold mb-2" style="color:var(--text-secondary)">Hak Akses Rapat</label>
-                    <div class="grid grid-cols-2 gap-3">
-                        <label class="cursor-pointer">
-                            <input type="radio" name="akses_meeting" value="semua_orang" x-model="aksesMode" class="peer sr-only">
-                            <div class="rounded-xl border-2 px-4 py-3 text-center hover:border-violet-300 peer-checked:border-violet-500 peer-checked:bg-violet-500/10 transition"
-                                style="border-color:var(--card-border);color:var(--text-secondary)">
-                                <div class="text-lg mb-0.5">👥</div>
-                                <div class="font-semibold text-sm" style="color:var(--text-primary)">Semua Orang</div>
-                                <div class="text-xs mt-0.5" style="color:var(--text-muted)">Bisa gabung pakai kode</div>
-                            </div>
-                        </label>
-                        <label class="cursor-pointer">
-                            <input type="radio" name="akses_meeting" value="pilih_user" x-model="aksesMode" class="peer sr-only">
-                            <div class="rounded-xl border-2 px-4 py-3 text-center hover:border-violet-300 peer-checked:border-violet-500 peer-checked:bg-violet-500/10 transition"
-                                style="border-color:var(--card-border);color:var(--text-secondary)">
-                                <div class="text-lg mb-0.5">🔒</div>
-                                <div class="font-semibold text-sm" style="color:var(--text-primary)">Undang User</div>
-                                <div class="text-xs mt-0.5" style="color:var(--text-muted)">Pilih siapa yang boleh masuk</div>
-                            </div>
-                        </label>
-                    </div>
-                </div>
-                <!-- User Picker (jika pilih_user) -->
-                <div x-show="aksesMode === 'pilih_user'" style="display: none;" x-cloak>
-                    <label class="block text-sm font-semibold mb-1.5" style="color:var(--text-secondary)">Pilih Pengguna</label>
-                    <div class="relative" @click.outside="showUserSearch = false">
-                        <input type="text" placeholder="Ketik nama untuk mencari..."
-                            x-model="userSearch"
-                            @input.debounce.300ms="if(userSearch.length >= 2) { fetch('/api/users?search=' + userSearch).then(r => r.json()).then(d => { searchResults = d; showUserSearch = true }) } else { searchResults = []; showUserSearch = false }"
-                            @focus="if(userSearch.length >= 2 && searchResults.length > 0) showUserSearch = true"
-                            class="w-full px-4 py-2.5 input-theme rounded-xl outline-none transition text-sm">
-                        <div x-show="showUserSearch && searchResults.length > 0"
-                            class="absolute z-20 mt-1 w-full bg-gray-800 border border-gray-700 rounded-xl shadow-xl max-h-48 overflow-y-auto">
-                            <template x-for="user in searchResults" :key="user.id">
-                                <div @mousedown.prevent="if(!selectedUsers.find(u => u.id === user.id)) { selectedUsers.push(user); searchResults = searchResults.filter(u => u.id !== user.id); userSearch = ''; showUserSearch = false }"
-                                    class="flex items-center gap-3 px-4 py-2.5 hover:bg-gray-700 cursor-pointer transition">
-                                    <div class="w-8 h-8 rounded-full bg-violet-600 flex items-center justify-center text-white text-xs font-bold" x-text="user.name.charAt(0).toUpperCase()"></div>
-                                    <div>
-                                        <div class="text-sm font-medium text-white" x-text="user.name"></div>
-                                        <div class="text-xs text-gray-400" x-text="user.email"></div>
+                    <div>
+                        <label class="block text-sm font-semibold mb-2" style="color:var(--text-secondary)">Jenis Agenda</label>
+                        <div class="grid grid-cols-2 gap-3">
+                            <label class="cursor-pointer">
+                                <input type="radio" name="jenis_rapat" value="Online" x-model="createJenis" class="peer sr-only">
+                                <div class="rounded-xl border-2 px-4 py-3 text-center hover:border-violet-300 peer-checked:border-violet-500 peer-checked:bg-violet-500/10 transition" style="border-color:var(--card-border);color:var(--text-secondary)">
+                                    <div class="flex justify-center mb-1">
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
                                     </div>
+                                    <div class="font-semibold text-sm" style="color:var(--text-primary)">Online</div>
+                                    <div class="text-xs mt-0.5" style="color:var(--text-muted)">Rapat dengan link</div>
+                                </div>
+                            </label>
+                            <label class="cursor-pointer">
+                                <input type="radio" name="jenis_rapat" value="Offline" x-model="createJenis" class="peer sr-only">
+                                <div class="rounded-xl border-2 px-4 py-3 text-center hover:border-violet-300 peer-checked:border-violet-500 peer-checked:bg-violet-500/10 transition" style="border-color:var(--card-border);color:var(--text-secondary)">
+                                    <div class="flex justify-center mb-1">
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                    </div>
+                                    <div class="font-semibold text-sm" style="color:var(--text-primary)">Offline</div>
+                                    <div class="text-xs mt-0.5" style="color:var(--text-muted)">Acara / Kegiatan</div>
+                                </div>
+                            </label>
+                        </div>
+                        @error('jenis_rapat') <p class="text-red-400 text-xs mt-1">{{ $message }}</p> @enderror
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold mb-2" style="color:var(--text-secondary)">Hak Akses Rapat</label>
+                        <div class="grid grid-cols-2 gap-3">
+                            <label class="cursor-pointer">
+                                <input type="radio" name="akses_meeting" value="semua_orang" x-model="aksesMode" class="peer sr-only">
+                                <div class="rounded-xl border-2 px-4 py-3 text-center hover:border-violet-300 peer-checked:border-violet-500 peer-checked:bg-violet-500/10 transition"
+                                    style="border-color:var(--card-border);color:var(--text-secondary)">
+                                    <div class="text-lg mb-0.5">👥</div>
+                                    <div class="font-semibold text-sm" style="color:var(--text-primary)">Semua Orang</div>
+                                    <div class="text-xs mt-0.5" style="color:var(--text-muted)">Bisa gabung pakai kode</div>
+                                </div>
+                            </label>
+                            <label class="cursor-pointer">
+                                <input type="radio" name="akses_meeting" value="pilih_user" x-model="aksesMode" class="peer sr-only">
+                                <div class="rounded-xl border-2 px-4 py-3 text-center hover:border-violet-300 peer-checked:border-violet-500 peer-checked:bg-violet-500/10 transition"
+                                    style="border-color:var(--card-border);color:var(--text-secondary)">
+                                    <div class="text-lg mb-0.5">🔒</div>
+                                    <div class="font-semibold text-sm" style="color:var(--text-primary)">Undang User</div>
+                                    <div class="text-xs mt-0.5" style="color:var(--text-muted)">Pilih siapa yang boleh masuk</div>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+                    <!-- User Picker (jika pilih_user) -->
+                    <div class="md:col-span-2" x-show="aksesMode === 'pilih_user'" style="display: none;" x-cloak>
+                        <label class="block text-sm font-semibold mb-1.5" style="color:var(--text-secondary)">Pilih Pengguna</label>
+                        <div class="relative" @click.outside="showUserSearch = false">
+                            <input type="text" placeholder="Ketik nama untuk mencari..."
+                                x-model="userSearch"
+                                @input.debounce.300ms="if(userSearch.length >= 2) { fetch('/api/users?search=' + userSearch).then(r => r.json()).then(d => { searchResults = d; showUserSearch = true }) } else { searchResults = []; showUserSearch = false }"
+                                @focus="if(userSearch.length >= 2 && searchResults.length > 0) showUserSearch = true"
+                                class="w-full px-4 py-2.5 input-theme rounded-xl outline-none transition text-sm">
+                            <div x-show="showUserSearch && searchResults.length > 0"
+                                class="absolute z-20 mt-1 w-full bg-gray-800 border border-gray-700 rounded-xl shadow-xl max-h-48 overflow-y-auto">
+                                <template x-for="user in searchResults" :key="user.id">
+                                    <div @mousedown.prevent="if(!selectedUsers.find(u => u.id === user.id)) { selectedUsers.push(user); searchResults = searchResults.filter(u => u.id !== user.id); userSearch = ''; showUserSearch = false }"
+                                        class="flex items-center gap-3 px-4 py-2.5 hover:bg-gray-700 cursor-pointer transition">
+                                        <div class="w-8 h-8 rounded-full bg-violet-600 flex items-center justify-center text-white text-xs font-bold" x-text="user.name.charAt(0).toUpperCase()"></div>
+                                        <div>
+                                            <div class="text-sm font-medium text-white" x-text="user.name"></div>
+                                            <div class="text-xs text-gray-400" x-text="user.email"></div>
+                                        </div>
+                                    </div>
+                                </template>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-2">
+                            <template x-for="(user, idx) in selectedUsers" :key="user.id">
+                                <div class="flex items-center gap-1.5 bg-violet-500/15 border border-violet-500/30 text-violet-300 text-xs px-2.5 py-1 rounded-full">
+                                    <span x-text="user.name"></span>
+                                    <button type="button" @click="selectedUsers.splice(idx, 1)" class="hover:text-white transition">&times;</button>
+                                    <input type="hidden" name="akses_user_ids[]" :value="user.id">
                                 </div>
                             </template>
                         </div>
+                        <div x-show="selectedUsers.length === 0" class="text-xs mt-2" style="color:var(--text-muted)">
+                            Belum ada pengguna yang dipilih. Ketik nama di atas untuk mencari.
+                        </div>
                     </div>
-                    <div class="flex flex-wrap gap-2 mt-2">
-                        <template x-for="(user, idx) in selectedUsers" :key="user.id">
-                            <div class="flex items-center gap-1.5 bg-violet-500/15 border border-violet-500/30 text-violet-300 text-xs px-2.5 py-1 rounded-full">
-                                <span x-text="user.name"></span>
-                                <button type="button" @click="selectedUsers.splice(idx, 1)" class="hover:text-white transition">&times;</button>
-                                <input type="hidden" name="akses_user_ids[]" :value="user.id">
-                            </div>
-                        </template>
-                    </div>
-                    <div x-show="selectedUsers.length === 0" class="text-xs mt-2" style="color:var(--text-muted)">
-                        Belum ada pengguna yang dipilih. Ketik nama di atas untuk mencari.
-                    </div>
-                </div>
-                <div class="grid grid-cols-2 gap-3">
                     <div>
                         <label class="block text-sm font-semibold mb-1.5" style="color:var(--text-secondary)">Tanggal <span class="text-red-400">*</span></label>
                         <input type="date" name="tanggal" required min="{{ date('Y-m-d') }}"
@@ -379,20 +378,21 @@
                                class="w-full px-3 py-2.5 input-theme rounded-xl outline-none transition text-sm">
                         @error('waktu') <p class="text-red-400 text-xs mt-1">{{ $message }}</p> @enderror
                     </div>
-                </div>
-                <div>
-                    <label class="block text-sm font-semibold mb-1.5" style="color:var(--text-secondary)">Deskripsi (opsional)</label>
-                    <textarea name="deskripsi_rapat" rows="3" placeholder="Topik bahasan, agenda, lokasi, dll."
-                              class="w-full px-4 py-2.5 input-theme rounded-xl outline-none transition text-sm resize-none"></textarea>
-                    @error('deskripsi_rapat') <p class="text-red-400 text-xs mt-1">{{ $message }}</p> @enderror
-                </div>
-                <div x-show="createJenis === 'Online'" style="display: none;">
-                    <div class="surface-card rounded-xl p-3 flex items-start gap-3 text-xs" style="border:1px solid rgba(139,92,246,0.2)">
-                        <svg class="w-4 h-4 mt-0.5 text-violet-500 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-                        <span style="color:var(--text-muted)">Link meeting akan otomatis tergenerate untuk rapat online.</span>
+                    <div class="md:col-span-2">
+                        <label class="block text-sm font-semibold mb-1.5" style="color:var(--text-secondary)">Deskripsi (opsional)</label>
+                        <textarea name="deskripsi_rapat" rows="2" placeholder="Topik bahasan, agenda, lokasi, dll."
+                                  class="w-full px-4 py-2.5 input-theme rounded-xl outline-none transition text-sm resize-none"></textarea>
+                        @error('deskripsi_rapat') <p class="text-red-400 text-xs mt-1">{{ $message }}</p> @enderror
+                    </div>
+                    <div class="md:col-span-2" x-show="createJenis === 'Online'" style="display: none;">
+                        <div class="surface-card rounded-xl p-3 flex items-start gap-3 text-xs" style="border:1px solid rgba(139,92,246,0.2)">
+                            <svg class="w-4 h-4 mt-0.5 text-violet-500 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                            <span style="color:var(--text-muted)">Link meeting akan otomatis tergenerate untuk rapat online.</span>
+                        </div>
                     </div>
                 </div>
-                <div class="flex gap-3 pt-1">
+                <!-- Tombol Aksi -->
+                <div class="flex gap-3 pt-5">
                     <button type="button" @click="showCreateModal = false"
                             class="flex-1 px-4 py-2.5 rounded-xl font-medium transition text-sm" style="border:1px solid var(--card-border);color:var(--text-secondary);background:var(--surface-bg)">
                         Batal
@@ -416,7 +416,7 @@
              x-transition:leave="transition ease-in duration-200"
              x-transition:leave-start="opacity-100 scale-100"
              x-transition:leave-end="opacity-0 scale-95"
-             class="card w-full max-w-2xl flex flex-col max-h-[90vh] overflow-hidden">
+             class="card w-full max-w-2xl flex flex-col max-h-[90dvh] overflow-hidden">
             <div class="px-6 py-5 border-b flex items-center justify-between shrink-0" style="border-color:var(--divider)">
                 <div>
                     <h3 class="text-lg font-semibold" style="color:var(--text-primary)">Edit Agenda</h3>
