@@ -1,0 +1,502 @@
+[
+  {
+    "audio_filename": "common_voice_id_28225629.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_28225629.mp3",
+    "reference_transcript": "Pelajaran guru itu menarik."
+  },
+  {
+    "audio_filename": "common_voice_id_27854122.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_27854122.mp3",
+    "reference_transcript": "Perempuan itu membeli daging ayam."
+  },
+  {
+    "audio_filename": "common_voice_id_20954191.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_20954191.mp3",
+    "reference_transcript": "Tom menuang brandy ke dalam gelas."
+  },
+  {
+    "audio_filename": "common_voice_id_24018365.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_24018365.mp3",
+    "reference_transcript": "Saya marah."
+  },
+  {
+    "audio_filename": "common_voice_id_20387958.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_20387958.mp3",
+    "reference_transcript": "Dia selalu melontarkan candaan vulgar."
+  },
+  {
+    "audio_filename": "common_voice_id_25039623.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_25039623.mp3",
+    "reference_transcript": "Biarkan saya sendiri, dia berkata dengan marah."
+  },
+  {
+    "audio_filename": "common_voice_id_31358556.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_31358556.mp3",
+    "reference_transcript": "Aku tidak akan diam."
+  },
+  {
+    "audio_filename": "common_voice_id_20952949.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_20952949.mp3",
+    "reference_transcript": "Mengapa rokmu begitu panjang?"
+  },
+  {
+    "audio_filename": "common_voice_id_24963238.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_24963238.mp3",
+    "reference_transcript": "aku ingin marah kepadanya tapi aku tak bisa."
+  },
+  {
+    "audio_filename": "common_voice_id_27853875.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_27853875.mp3",
+    "reference_transcript": "Di depan rumahku sedang dibangun sebuah gedung."
+  },
+  {
+    "audio_filename": "common_voice_id_24015865.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_24015865.mp3",
+    "reference_transcript": "Negeri ini sedang krisis orang jujur."
+  },
+  {
+    "audio_filename": "common_voice_id_19165773.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_19165773.mp3",
+    "reference_transcript": "Aku sudah mencapai batasku."
+  },
+  {
+    "audio_filename": "common_voice_id_38746770.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_38746770.mp3",
+    "reference_transcript": "Tom menaiki tangga secara perlahan."
+  },
+  {
+    "audio_filename": "common_voice_id_22901092.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_22901092.mp3",
+    "reference_transcript": "Mereka tidak ke sekolah saat akhir pekan."
+  },
+  {
+    "audio_filename": "common_voice_id_25990029.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_25990029.mp3",
+    "reference_transcript": "“Minyaki leherku dulu,” jawab Tin Woodman."
+  },
+  {
+    "audio_filename": "common_voice_id_19648451.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_19648451.mp3",
+    "reference_transcript": "Saya juga bekerja pada hari Minggu."
+  },
+  {
+    "audio_filename": "common_voice_id_21730123.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_21730123.mp3",
+    "reference_transcript": "Di mana koranku?"
+  },
+  {
+    "audio_filename": "common_voice_id_20954829.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_20954829.mp3",
+    "reference_transcript": "Simpan itu dalam ingatanmu bahwa tidak ada jalan yang menyenangkan untuk semua."
+  },
+  {
+    "audio_filename": "common_voice_id_20954345.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_20954345.mp3",
+    "reference_transcript": "Tidak, tidak sakit."
+  },
+  {
+    "audio_filename": "common_voice_id_25990708.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_25990708.mp3",
+    "reference_transcript": "Davies disebutkan dalam pengiriman setelah kampanye Gallipoli."
+  },
+  {
+    "audio_filename": "common_voice_id_22787921.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_22787921.mp3",
+    "reference_transcript": "waktu pengerjaan tersisa lima menit lagi"
+  },
+  {
+    "audio_filename": "common_voice_id_20955095.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_20955095.mp3",
+    "reference_transcript": "Sekolah ini pelajar asingnya banyak."
+  },
+  {
+    "audio_filename": "common_voice_id_24510307.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_24510307.mp3",
+    "reference_transcript": "Mary belum mulai."
+  },
+  {
+    "audio_filename": "common_voice_id_24015843.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_24015843.mp3",
+    "reference_transcript": "seseorang mahasiswa seharusnya belajar lebih giat lagi."
+  },
+  {
+    "audio_filename": "common_voice_id_20954730.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_20954730.mp3",
+    "reference_transcript": "Tom lahir di mana?"
+  },
+  {
+    "audio_filename": "common_voice_id_23724078.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_23724078.mp3",
+    "reference_transcript": "Apa yang sedang kamu bicarakan?"
+  },
+  {
+    "audio_filename": "common_voice_id_20263271.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_20263271.mp3",
+    "reference_transcript": "Moskwa terlihat indah dari angkasa."
+  },
+  {
+    "audio_filename": "common_voice_id_37439364.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_37439364.mp3",
+    "reference_transcript": "Anak itu bilang bahwa taksi tersebut telah lenyap di dalam kabut."
+  },
+  {
+    "audio_filename": "common_voice_id_22005672.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_22005672.mp3",
+    "reference_transcript": "Lakukan apapun yang diperlukan."
+  },
+  {
+    "audio_filename": "common_voice_id_27488291.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_27488291.mp3",
+    "reference_transcript": "Itu nampak seperti telor."
+  },
+  {
+    "audio_filename": "common_voice_id_22901093.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_22901093.mp3",
+    "reference_transcript": "Saya akan membeli gelas ini. Kemudian, saya juga akan membeli piring ini."
+  },
+  {
+    "audio_filename": "common_voice_id_21721915.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_21721915.mp3",
+    "reference_transcript": "Kita banyak membuang waktu."
+  },
+  {
+    "audio_filename": "common_voice_id_22787927.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_22787927.mp3",
+    "reference_transcript": "Tanggal dua puluh bulan ini ada ujian bahasa Jepang."
+  },
+  {
+    "audio_filename": "common_voice_id_25263687.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_25263687.mp3",
+    "reference_transcript": "Pak guru mengkhawatirkan Tom yang sering tidak hadir."
+  },
+  {
+    "audio_filename": "common_voice_id_19648517.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_19648517.mp3",
+    "reference_transcript": "Tadi ada masalah di sekolah."
+  },
+  {
+    "audio_filename": "common_voice_id_20387887.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_20387887.mp3",
+    "reference_transcript": "Perubahan itu bagus."
+  },
+  {
+    "audio_filename": "common_voice_id_25038176.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_25038176.mp3",
+    "reference_transcript": "Pak Kobayashi tinggal di kota yang orangnya banyak."
+  },
+  {
+    "audio_filename": "common_voice_id_39588342.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_39588342.mp3",
+    "reference_transcript": "Orang yang memakai kacamata itu adalah Pak Matsui."
+  },
+  {
+    "audio_filename": "common_voice_id_20362596.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_20362596.mp3",
+    "reference_transcript": "Mary gagal lagi. Meski begitu, dia masih muda."
+  },
+  {
+    "audio_filename": "common_voice_id_27627462.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_27627462.mp3",
+    "reference_transcript": "Suami Ibu Kobayashi bekerja di rumah sakit."
+  },
+  {
+    "audio_filename": "common_voice_id_23583179.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_23583179.mp3",
+    "reference_transcript": "Aku bisa hidup tanpa air."
+  },
+  {
+    "audio_filename": "common_voice_id_19197575.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_19197575.mp3",
+    "reference_transcript": "Kalau tombol ini ditekan, pintu akan terbuka."
+  },
+  {
+    "audio_filename": "common_voice_id_28161785.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_28161785.mp3",
+    "reference_transcript": "Novel ini membosankan."
+  },
+  {
+    "audio_filename": "common_voice_id_21730120.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_21730120.mp3",
+    "reference_transcript": "Aku menggenggam sebuah buku."
+  },
+  {
+    "audio_filename": "common_voice_id_24778357.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_24778357.mp3",
+    "reference_transcript": "Anda ingin menikah dengan orang yang bagaimana."
+  },
+  {
+    "audio_filename": "common_voice_id_20387888.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_20387888.mp3",
+    "reference_transcript": "Tom menjelaskannya padaku."
+  },
+  {
+    "audio_filename": "common_voice_id_25169467.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_25169467.mp3",
+    "reference_transcript": "Tom bersiap pergi ke sekolah."
+  },
+  {
+    "audio_filename": "common_voice_id_22787963.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_22787963.mp3",
+    "reference_transcript": "Coba saya lihat daftar itu."
+  },
+  {
+    "audio_filename": "common_voice_id_19062444.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_19062444.mp3",
+    "reference_transcript": "Dia menulis surat untuk ibunya."
+  },
+  {
+    "audio_filename": "common_voice_id_24778327.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_24778327.mp3",
+    "reference_transcript": "Saya sangat tidak mengerti apa yang anda bicarakan."
+  },
+  {
+    "audio_filename": "common_voice_id_27853793.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_27853793.mp3",
+    "reference_transcript": "Apakah Mary sudah mulai?"
+  },
+  {
+    "audio_filename": "common_voice_id_25990585.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_25990585.mp3",
+    "reference_transcript": "Setelah itu, produksi diubah menggunakan gandar roda Clark-Hurth buatan Italia."
+  },
+  {
+    "audio_filename": "common_voice_id_20953236.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_20953236.mp3",
+    "reference_transcript": "Pak Matsui dan Pak Lee berteman."
+  },
+  {
+    "audio_filename": "common_voice_id_25994059.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_25994059.mp3",
+    "reference_transcript": "Ayahnya bekerja sebagai Kanselir keenam belas."
+  },
+  {
+    "audio_filename": "common_voice_id_24015783.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_24015783.mp3",
+    "reference_transcript": "menjelajah gunung adalah hobi kami yang tidak tergantikan."
+  },
+  {
+    "audio_filename": "common_voice_id_32790690.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_32790690.mp3",
+    "reference_transcript": "Eh, ada kupu-kupu!"
+  },
+  {
+    "audio_filename": "common_voice_id_23804773.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_23804773.mp3",
+    "reference_transcript": "Aku di gunung."
+  },
+  {
+    "audio_filename": "common_voice_id_24123340.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_24123340.mp3",
+    "reference_transcript": "jalanan saat ini sangat sepi untuk malam ini."
+  },
+  {
+    "audio_filename": "common_voice_id_23745374.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_23745374.mp3",
+    "reference_transcript": "Saya membutuhkan waktu dan tenaga untuk menyelesaikan buku teks Islandia saya."
+  },
+  {
+    "audio_filename": "common_voice_id_24851696.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_24851696.mp3",
+    "reference_transcript": "Saya harus tidur."
+  },
+  {
+    "audio_filename": "common_voice_id_20953941.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_20953941.mp3",
+    "reference_transcript": "Terkadang dia bertingkah seolah-olah dia adalah bosku."
+  },
+  {
+    "audio_filename": "common_voice_id_19803171.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_19803171.mp3",
+    "reference_transcript": "Air adalah sumber utama dalam kehidupan warga desa Sukajati"
+  },
+  {
+    "audio_filename": "common_voice_id_24982788.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_24982788.mp3",
+    "reference_transcript": "Aku suka kamu!"
+  },
+  {
+    "audio_filename": "common_voice_id_19748939.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_19748939.mp3",
+    "reference_transcript": "Tom mengirimkan sebuah pesan pendek yang sangat menarik untukku."
+  },
+  {
+    "audio_filename": "common_voice_id_35373186.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_35373186.mp3",
+    "reference_transcript": "Tinggalkan sendiri, gadis kecil itu mulai menangis."
+  },
+  {
+    "audio_filename": "common_voice_id_20953366.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_20953366.mp3",
+    "reference_transcript": "Kali ini kita menang."
+  },
+  {
+    "audio_filename": "common_voice_id_25295718.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_25295718.mp3",
+    "reference_transcript": "Ketika aku memasuki kafe, aku melihat dua pemuda sedang menyaksikan pertandingan gulat di televisi."
+  },
+  {
+    "audio_filename": "common_voice_id_31419420.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_31419420.mp3",
+    "reference_transcript": "Iya karang gigi parah."
+  },
+  {
+    "audio_filename": "common_voice_id_27457944.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_27457944.mp3",
+    "reference_transcript": "Kapal akan berlabuh di Cadiz."
+  },
+  {
+    "audio_filename": "common_voice_id_39667262.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_39667262.mp3",
+    "reference_transcript": "Ruangan ini terlalu sempit untuk kami."
+  },
+  {
+    "audio_filename": "common_voice_id_31392109.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_31392109.mp3",
+    "reference_transcript": "Aku tak bisa menahan diri untuk tidak tertawa."
+  },
+  {
+    "audio_filename": "common_voice_id_25018466.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_25018466.mp3",
+    "reference_transcript": "tolong rumahnya di kunci kalau keluar"
+  },
+  {
+    "audio_filename": "common_voice_id_39917058.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_39917058.mp3",
+    "reference_transcript": "Dia takut dengan istrinya."
+  },
+  {
+    "audio_filename": "common_voice_id_21277608.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_21277608.mp3",
+    "reference_transcript": "Itu kelinci yang jahat."
+  },
+  {
+    "audio_filename": "common_voice_id_19487566.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_19487566.mp3",
+    "reference_transcript": "Saya menyetujui usulnya."
+  },
+  {
+    "audio_filename": "common_voice_id_35278955.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_35278955.mp3",
+    "reference_transcript": "Pos udara lebih cepat sampai daripada pos laut."
+  },
+  {
+    "audio_filename": "common_voice_id_34425992.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_34425992.mp3",
+    "reference_transcript": "Kekalahan itu sangat menghancurkan dia."
+  },
+  {
+    "audio_filename": "common_voice_id_19522983.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_19522983.mp3",
+    "reference_transcript": "sepuluh menit lagi pukul lima."
+  },
+  {
+    "audio_filename": "common_voice_id_24931131.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_24931131.mp3",
+    "reference_transcript": "Rumahku menghadap selatan."
+  },
+  {
+    "audio_filename": "common_voice_id_20954031.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_20954031.mp3",
+    "reference_transcript": "rumah adalah tempat kita pulang"
+  },
+  {
+    "audio_filename": "common_voice_id_23820415.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_23820415.mp3",
+    "reference_transcript": "Hidup seperti larry"
+  },
+  {
+    "audio_filename": "common_voice_id_20953504.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_20953504.mp3",
+    "reference_transcript": "Pada hari Minggu adik laki-laki saya membaca buku dan menonton televisi."
+  },
+  {
+    "audio_filename": "common_voice_id_20952821.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_20952821.mp3",
+    "reference_transcript": "Buah segar baik untuk kesehatan."
+  },
+  {
+    "audio_filename": "common_voice_id_27458115.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_27458115.mp3",
+    "reference_transcript": "Tidak tahu mau pergi ke mana."
+  },
+  {
+    "audio_filename": "common_voice_id_25295795.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_25295795.mp3",
+    "reference_transcript": "Saya seminggu sekali pergi ke karaoke."
+  },
+  {
+    "audio_filename": "common_voice_id_28096577.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_28096577.mp3",
+    "reference_transcript": "Aku hendak bertanya kepadamu hal yang sama."
+  },
+  {
+    "audio_filename": "common_voice_id_20953472.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_20953472.mp3",
+    "reference_transcript": "banyak terdapat gereja disini."
+  },
+  {
+    "audio_filename": "common_voice_id_35328735.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_35328735.mp3",
+    "reference_transcript": "Ini yang kulakukan untuk hidup."
+  },
+  {
+    "audio_filename": "common_voice_id_25994194.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_25994194.mp3",
+    "reference_transcript": "Ia juga telah melakukan tur secara luas dengan aksi tersebut sebagai The Crystal Method."
+  },
+  {
+    "audio_filename": "common_voice_id_19878661.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_19878661.mp3",
+    "reference_transcript": "Akankah Anda buka pintunya?"
+  },
+  {
+    "audio_filename": "common_voice_id_39600072.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_39600072.mp3",
+    "reference_transcript": "Dimana ada keinginan, disitu ada jalan."
+  },
+  {
+    "audio_filename": "common_voice_id_35278190.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_35278190.mp3",
+    "reference_transcript": "Mulai tahun depan kakak laki-laki saya bekerja di bank."
+  },
+  {
+    "audio_filename": "common_voice_id_19487563.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_19487563.mp3",
+    "reference_transcript": "Hal ini tidak akan pernah berakhir."
+  },
+  {
+    "audio_filename": "common_voice_id_19197584.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_19197584.mp3",
+    "reference_transcript": "Berapa lama waktu yang dibutuhkan?"
+  },
+  {
+    "audio_filename": "common_voice_id_28672419.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_28672419.mp3",
+    "reference_transcript": "Kamu seharusnya langsung berbicara dengan Tom."
+  },
+  {
+    "audio_filename": "common_voice_id_24015802.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_24015802.mp3",
+    "reference_transcript": "Wahyu terlihat sangat murung."
+  },
+  {
+    "audio_filename": "common_voice_id_22412708.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_22412708.mp3",
+    "reference_transcript": "Awasi pria itu."
+  },
+  {
+    "audio_filename": "common_voice_id_39652787.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_39652787.mp3",
+    "reference_transcript": "penampilan mereka sangat mengesankan"
+  },
+  {
+    "audio_filename": "common_voice_id_30591565.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_30591565.mp3",
+    "reference_transcript": "Tolong izinkan kami mengambil pekerjaan ini."
+  },
+  {
+    "audio_filename": "common_voice_id_24023119.mp3",
+    "audio_path": "E:\\joki\\GEVSY\\asstagfirullah\\asstagfirullah\\testta-main\\whisper_server\\evaluation\\ground_truth\\id\\clips\\common_voice_id_24023119.mp3",
+    "reference_transcript": "berapa sisa uang saya?"
+  }
+]
